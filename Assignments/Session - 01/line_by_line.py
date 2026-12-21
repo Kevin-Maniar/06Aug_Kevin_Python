@@ -22,7 +22,7 @@ pritn("""
 |   City: Mumbai | Delhi                |
 |   Contact: 8050480504                 | 
 |---------------------------------------|
-""")
+""") # python execute code line by line and stop automatic where compiler meet an error
 
 print("""
 |---------------------------------------|
