@@ -3,11 +3,11 @@
 '''
 
 print("Welcome to Python")
-print("Best of luck for your official python Journey faaaah")
+print("Best of luck for your python Journey")
 
 """
 Welcome to Python
-Best of luck for your official python Journey faaaah
+Best of luck for your official python Journey
 
 E:\06Aug_Kevin_Python>python --version
 Python 3.14.11
